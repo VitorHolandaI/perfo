@@ -1,28 +1,16 @@
 {
   "schemaVersion": 1,
   "pluginId": "vitor.perfo",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "target": "x86_64-unknown-linux-musl",
   "omarchyContract": 1,
-  "sourceCommit": "b403f5ee193c38da3de681d5f075594200c5da50",
-  "buildRun": "https://github.com/VitorHolandaI/perfo-src/actions/runs/43598947791",
+  "sourceCommit": "eadf7ee829546f18d0b7ef84ca1efc4ee97c4ed9",
+  "buildRun": "https://github.com/VitorHolandaI/perfo-src/actions/runs/49791403059",
   "files": [
     {
       "path": "BarWidget.qml",
       "sha256": "955f4a69eff007f17d8a50d312c619e21a95309e95f9d752c8b431f8235bc35f",
       "size": 11976,
-      "mode": "0644"
-    },
-    {
-      "path": "Panel.qml",
-      "sha256": "3b2e276ea056988e8091dcfe8312f1fd3366339b6aa23ea9e9f60228f07b1f97",
-      "size": 52181,
-      "mode": "0644"
-    },
-    {
-      "path": "ProcessGrid.qml",
-      "sha256": "b601245455e64f282e2c133b66e47cde298dcdf581986d434bdce5dd27976d5d",
-      "size": 1471,
       "mode": "0644"
     },
     {
@@ -32,9 +20,21 @@
       "mode": "0644"
     },
     {
+      "path": "HelperAnswer.qml",
+      "sha256": "5c1a1793758006224133a49242919daf720db0d5413fc4a86f83d5e6f002f577",
+      "size": 2666,
+      "mode": "0644"
+    },
+    {
       "path": "HistoryPage.qml",
-      "sha256": "a19df1e76ed783e548cb3a8a701c8c0e8336880c531505d98a1588d7eb7b34d9",
-      "size": 107850,
+      "sha256": "caa7a05865884150cd2b324f2619f4f36360eb3deb98471687ff7f7a31266e76",
+      "size": 120455,
+      "mode": "0644"
+    },
+    {
+      "path": "Panel.qml",
+      "sha256": "72fbe0ab93d9d4e13084d765b58d38cf9bbdcdbcda8754e064ab8d043505617c",
+      "size": 54335,
       "mode": "0644"
     },
     {
@@ -45,19 +45,25 @@
     },
     {
       "path": "ProcessDeadline.qml",
-      "sha256": "56c021634704def5e9854841743634384f992588e6f0c936e48f55a6e43e5b6a",
-      "size": 1664,
+      "sha256": "38743bd01efe08525a354dbefcf863bdf4d3ff1aff818a5b6e52f00572ab8a1d",
+      "size": 4900,
+      "mode": "0644"
+    },
+    {
+      "path": "ProcessGrid.qml",
+      "sha256": "b601245455e64f282e2c133b66e47cde298dcdf581986d434bdce5dd27976d5d",
+      "size": 1471,
       "mode": "0644"
     },
     {
       "path": "manifest.json",
-      "sha256": "67b1d1f0294c563280f88d5ed873acf60b0003e99d00b58aca2b2457de0ab3ff",
+      "sha256": "2fd0849e29666dd71c888e9623b1b7696e4820eeafe48dd42b69f42a2d005459",
       "size": 517,
       "mode": "0644"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
-      "sha256": "96d12bd42b065c796216e010a2f7d978d243154869d7a9a14e16f6c3b42de25f",
+      "sha256": "ad7467015472457502b088d7734c2e856dbd71e74df6e58654d96031b13e8169",
       "size": 33936,
       "mode": "0644"
     },
@@ -81,8 +87,8 @@
     },
     {
       "path": "bin/perfo",
-      "sha256": "c5fb32652f277d5d78db9b89f0d1651227a436f41b00c6cd6a46ef2aec0a8b9e",
-      "size": 2286448,
+      "sha256": "ef1342f5fde812ae3a0be3a175358823a4c5076c880813258d7a8cff849cb699",
+      "size": 2351984,
       "mode": "0755"
     }
   ]
